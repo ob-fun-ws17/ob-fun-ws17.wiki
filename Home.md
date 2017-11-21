@@ -6,4 +6,4 @@
 
 ### Beispiel für Eintrag
 
-- Minesweeper ([Repository](...), [Website](...)
+- Minesweeper ([Repository](...), [Website](...))
