@@ -5,7 +5,7 @@
 - Hangman Server ([Repository](https://github.com/ob-fun-ws17/studienarbeit-hangkell), [Website](https://ob-fun-ws17.github.io/studienarbeit-hangkell/index.html))
 - Dashboard ([Repository](https://github.com/ob-fun-ws17/studienarbeit-dash), [Website](https://github.com/ob-fun-ws17/studienarbeit-dash))
 - Pathfinder ([Repository](https://github.com/ob-fun-ws17/studienarbeit-pathfinder))
--Ts3-musicBot([Repository](https://github.com/ob-fun-ws17/studienarbeit-ts3-musicbot))
+- Ts3-musicBot([Repository](https://github.com/ob-fun-ws17/studienarbeit-ts3-musicbot))
 
 
 ### Beispiel für Eintrag
