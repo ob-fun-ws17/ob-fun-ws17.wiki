@@ -11,3 +11,4 @@
 - Webserver ([Respository](https://github.com/ob-fun-ws17/studienarbeit-flojo.git))
 - MP3-Formatter ([Repository](https://github.com/ob-fun-ws17/studienarbeit-mp3-formatter), [Website](https://ob-fun-ws17.github.io/studienarbeit-mp3-formatter/))
 - CopyManager ([Repository](https://github.com/ob-fun-ws17/studienarbeit-flagchecker))
+- JpegRawOrganizer ([Repository](https://github.com/ob-fun-ws17/studienarbeit-haskell_io), [Webiste](https://ob-fun-ws17.github.io/studienarbeit-haskell_io/))
