@@ -9,6 +9,6 @@
 - Destination([Repository](https://github.com/ob-fun-ws17/studienarbeit-destination.git), [Website](https://ob-fun-ws17.github.io/studienarbeit-destination/))
 - Traveling-Salesman ([Repository](https://github.com/ob-fun-ws17/studienarbeit-travelling-salesman))
 - Webserver ([Respository](https://github.com/ob-fun-ws17/studienarbeit-flojo.git))
-- MP3-Formatter ([Repository](https://github.com/ob-fun-ws17/studienarbeit-mp3-formatter), [Website](https://ob-fun-ws17.github.io/studienarbeit-mp3-formatter/))
+- Sudoku-Solver ([Repository](https://github.com/ob-fun-ws17/studienarbeit-sudoku-solver), [Website](https://ob-fun-ws17.github.io/studienarbeit-sudoku-solver/))
 - CopyManager ([Repository](https://github.com/ob-fun-ws17/studienarbeit-flagchecker))
 - JpegRawOrganizer ([Repository](https://github.com/ob-fun-ws17/studienarbeit-haskell_io), [Website](https://ob-fun-ws17.github.io/studienarbeit-haskell_io/))
