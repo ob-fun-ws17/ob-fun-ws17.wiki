@@ -12,4 +12,4 @@
 - Sudoku-Solver ([Repository](https://github.com/ob-fun-ws17/studienarbeit-sudoku-solver), [Website](https://ob-fun-ws17.github.io/studienarbeit-sudoku-solver/))
 - CopyManager ([Repository](https://github.com/ob-fun-ws17/studienarbeit-flagchecker))
 - JpegRawOrganizer ([Repository](https://github.com/ob-fun-ws17/studienarbeit-haskell_io), [Website](https://ob-fun-ws17.github.io/studienarbeit-haskell_io/))
-- The pisces programming language ([Repository](https://github.com/ob-fun-ws17/studienarbeit-pisces))
+- The pisces programming language ([Repository](https://github.com/FPar/pisces))
