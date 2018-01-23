@@ -2,7 +2,7 @@
 
 # Themen und Links
 
-- MiaNet (Mäxchen) ([Repository](https://github.com/orgs/ob-fun-ws17/teams/mianet), [Website](https://ob-fun-ws17.github.io/studienarbeit-mianet/))
+- MiaNet (Mäxchen) ([Repository](https://github.com/ob-fun-ws17/studienarbeit-mianet), [Website](https://ob-fun-ws17.github.io/studienarbeit-mianet/))
 - Hangman Server ([Repository](https://github.com/ob-fun-ws17/studienarbeit-hangkell), [Website](https://ob-fun-ws17.github.io/studienarbeit-hangkell/index.html))
 - Dashboard ([Repository](https://github.com/ob-fun-ws17/studienarbeit-dash), [Website](https://github.com/ob-fun-ws17/studienarbeit-dash))
 - Pathfinder ([Repository](https://github.com/ob-fun-ws17/studienarbeit-pathfinder))
